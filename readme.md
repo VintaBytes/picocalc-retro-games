@@ -8,7 +8,7 @@ This repository is both a playground for game development and a practical testin
 
 | Game | Description | Version |
 |---|---|---|
-| [DELTA RAID](./delta_raid/README.md) | A retro-style vertical scrolling shooter featuring ten handcrafted sectors and an endless procedurally generated river. | 0.6 |
+| [DELTA RAID](delta_raid/readme.md) | A retro-style vertical scrolling shooter featuring ten handcrafted sectors and an endless procedurally generated river. | 0.6 |
 
 More games and experiments will be added as development progresses.
 
