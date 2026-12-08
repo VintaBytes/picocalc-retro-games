@@ -7,8 +7,12 @@ Take control of an aircraft and navigate a winding river through ten increasingl
 Complete the campaign to unlock an endless, procedurally generated river where your flying skills and fuel management determine how far you can go.
 
 <p align="center">
-  <img src="docs/screenshots/hero-vertical-red.png" alt="PicoCalc BASIC vertical layout running a red 3D graphics demo" width="340">
-  <img src="docs/screenshots/basic-listing.png" alt="PicoCalc BASIC vertical layout showing BASIC source and the READY prompt" width="340">
+  <img src="img/delta_raid_01.png" alt="" width="320">
+  <img src="img/delta_raid_02.png" alt="" width="320">
+</p>
+<p align="center">
+  <img src="img/delta_raid_04.png" alt="" width="320">
+  <img src="img/delta_raid_03.png" alt="" width="320">
 </p>
 
 ## Features
