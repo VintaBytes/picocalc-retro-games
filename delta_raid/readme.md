@@ -53,6 +53,8 @@ The current release is distributed as a UF2 firmware file for the **PicoCalc equ
 
 Put your Pico into BOOTSEL mode and copy `DELTA-RAID-0.6.uf2` to the mounted USB drive.
 
+**[Download RP2350A UF2 file](https://github.com/VintaBytes/picocalc-retro-games/blob/main/delta_raid/delta-raid-picocalc.uf2)**
+
 ## Feedback welcome!
 
 This is an early playable release shared to gather feedback while development of PicoGame SDK continues.
